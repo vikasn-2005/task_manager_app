@@ -10,13 +10,9 @@ A full-featured Flutter task manager app built with Firebase Authentication, Clo
 |:---:|:---:|:---:|
 | ![Login](screenshots/login_screen.png) | ![Sign Up](screenshots/signup_screen.png) | ![Home](screenshots/home_screen.png) |
 
-| Pending Tasks | Completed Tasks | Add Task |
-|:---:|:---:|:---:|
-| ![Pending](screenshots/pending_task_screen.png) | ![Completed](screenshots/completed_task_screen.png) | ![Add Task](screenshots/add_task_screen.png) |
-
-| Sign Out |
-|:---:|
-| ![Sign Out](screenshots/signOut_tab.png) |
+| Pending Tasks | Completed Tasks | Add Task | Sign Out |
+|:---:|:---:|:---:|:---:|
+| ![Pending](screenshots/pending_task_screen.png) | ![Completed](screenshots/completed_task_screen.png) | ![Add Task](screenshots/add_task_screen.png) | ![Sign Out](screenshots/signOut_tab.png) |
 
 ---
 
